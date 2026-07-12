@@ -23,6 +23,9 @@ proptest = "1"
 ag-ui-protocol = { path = "../ag-ui-protocol" }
 tower = { version = "0.5", features = ["util"] }
 http-body-util = "0.1"
+reqwest = { version = "0.12", features = ["stream", "json"] }
+futures-util = "0.3"
+bytes = "1"
 
 [features]
 default = []
