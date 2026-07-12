@@ -100,13 +100,14 @@ async fn full_run_lifecycle_over_http() {
         .unwrap();
 
     assert_eq!(resp.status(), 200);
-    assert!(resp
-        .headers()
-        .get("content-type")
-        .unwrap()
-        .to_str()
-        .unwrap()
-        .starts_with("text/event-stream"));
+    assert!(
+        resp.headers()
+            .get("content-type")
+            .unwrap()
+            .to_str()
+            .unwrap()
+            .starts_with("text/event-stream")
+    );
 
     // Stream the body chunk by chunk (just like the AG-UI TS client's ReadableStream).
     let mut stream = resp.bytes_stream();
@@ -139,15 +140,17 @@ async fn full_run_lifecycle_over_http() {
     );
 
     // Should contain message start, content, and end events.
-    assert!(events
-        .iter()
-        .any(|e| matches!(e, Event::TextMessageStart(_))));
-    assert!(events
-        .iter()
-        .any(|e| matches!(e, Event::TextMessageContent(_))));
-    assert!(events
-        .iter()
-        .any(|e| matches!(e, Event::TextMessageEnd(_))));
+    assert!(
+        events
+            .iter()
+            .any(|e| matches!(e, Event::TextMessageStart(_)))
+    );
+    assert!(
+        events
+            .iter()
+            .any(|e| matches!(e, Event::TextMessageContent(_)))
+    );
+    assert!(events.iter().any(|e| matches!(e, Event::TextMessageEnd(_))));
 
     // Reconstruct the message text from content deltas.
     let full_text: String = events

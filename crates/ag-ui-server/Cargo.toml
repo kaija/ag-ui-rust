@@ -10,7 +10,7 @@ keywords = ["ag-ui", "agent", "server", "sse", "ai"]
 categories = ["web-programming::http-server", "asynchronous", "network-programming"]
 
 [dependencies]
-ag-ui-protocol = { path = "../ag-ui-protocol" }
+ag-ui-protocol = { version = "0.1.0", path = "../ag-ui-protocol" }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 thiserror = "2"
@@ -23,7 +23,7 @@ tokio = { version = "1", features = ["sync", "rt", "macros", "time"] }
 [dev-dependencies]
 tokio = { version = "1", features = ["full"] }
 proptest = "1"
-ag-ui-protocol = { path = "../ag-ui-protocol" }
+ag-ui-protocol = { version = "0.1.0", path = "../ag-ui-protocol" }
 tower = { version = "0.5", features = ["util"] }
 http-body-util = "0.1"
 reqwest = { version = "0.12", features = ["stream", "json"] }
