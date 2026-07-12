@@ -1,0 +1,14 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Read implementation plan before coding",
+      "trigger": "PreTaskExec",
+      "action": {
+        "type": "agent",
+        "prompt": "Before implementing any code, read the file docs/superpowers/plans/2026-07-12-ag-ui-server-library.md to understand the detailed implementation instructions, exact file contents, and test cases for the current task. Use the step-by-step guidance in the plan document to inform your implementation."
+      }
+    }
+  ]
+}
+

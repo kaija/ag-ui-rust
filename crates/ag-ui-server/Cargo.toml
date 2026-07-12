@@ -1,0 +1,33 @@
+[package]
+name = "ag-ui-server"
+version = "0.1.0"
+description = "Server-side runtime for the AG-UI protocol: agent trait, event streaming, SSE encoding, Axum integration."
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+ag-ui-protocol = { path = "../ag-ui-protocol" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+uuid = { version = "1", features = ["v4"] }
+futures-util = "0.3"
+tokio-stream = "0.1"
+json-patch = "3"
+tokio = { version = "1", features = ["sync", "rt", "macros", "time"] }
+
+[dev-dependencies]
+tokio = { version = "1", features = ["full"] }
+proptest = "1"
+ag-ui-protocol = { path = "../ag-ui-protocol" }
+tower = { version = "0.5", features = ["util"] }
+http-body-util = "0.1"
+
+[features]
+default = []
+axum = ["dep:axum"]
+
+[dependencies.axum]
+version = "0.8"
+optional = true

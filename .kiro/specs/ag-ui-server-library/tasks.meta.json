@@ -1,0 +1,733 @@
+{
+  "pbtResults": {
+    "1.4 Write property test for message round-trip": {
+      "status": "passed",
+      "lastRunTimestamp": 1783847673161
+    },
+    "2.3 Write property test for RunAgentInput round-trip": {
+      "status": "passed",
+      "lastRunTimestamp": 1783847993731
+    },
+    "3.3 Write property test for event round-trip": {
+      "status": "passed",
+      "lastRunTimestamp": 1783848483217
+    },
+    "5.5 Write property test for SSE frame round-trip": {
+      "status": "passed",
+      "lastRunTimestamp": 1783850528811
+    },
+    "6.3 Write property tests for verifier": {
+      "status": "passed",
+      "lastRunTimestamp": 1783850839070
+    },
+    "8.5 Write property tests for run pipeline": {
+      "status": "passed",
+      "lastRunTimestamp": 1783851594579
+    },
+    "9.4 Write property test for state diff round-trip": {
+      "status": "passed",
+      "lastRunTimestamp": 1783852023180
+    }
+  },
+  "executionHistory": {
+    "1.1 Create workspace root Cargo.toml with resolver \"3\", members `[\"crates/*\", \"examples/*\"]`, and workspace.package (edition 2024, MIT license)": [
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847016347
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847027062
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847238656
+      }
+    ],
+    "1.2 Implement `crates/ag-ui-protocol/src/message.rs` with all 7 message roles": [
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847016431
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847247990
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847399482
+      }
+    ],
+    "1.3 Write wire-format tests in `crates/ag-ui-protocol/tests/wire.rs`": [
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847016470
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847408091
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847499941
+      }
+    ],
+    "1.4 Write property test for message round-trip": [
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847016506
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847508406
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847690747
+      }
+    ],
+    "2.1 Implement `crates/ag-ui-protocol/src/input.rs`": [
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847016541
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847700053
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847797319
+      }
+    ],
+    "2.2 Write wire-format tests for RunAgentInput (append to tests/wire.rs)": [
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847016571
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847806335
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847872028
+      }
+    ],
+    "2.3 Write property test for RunAgentInput round-trip": [
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847016596
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847876662
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783848007456
+      }
+    ],
+    "3.1 Implement `crates/ag-ui-protocol/src/events.rs` with all 33 event structs": [
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847016621
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783848012775
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783848181228
+      }
+    ],
+    "3.2 Write wire-format tests for events (append to tests/wire.rs)": [
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847016646
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783848199400
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783848340043
+      }
+    ],
+    "3.3 Write property test for event round-trip": [
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847016673
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783848344775
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783848499616
+      }
+    ],
+    "4.1 Implement `crates/ag-ui-protocol/src/capabilities.rs`": [
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847016704
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783848512891
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783848648459
+      }
+    ],
+    "4.2 Write inline tests for capabilities serialization": [
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847016729
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783848659399
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783848664211
+      }
+    ],
+    "5.1 Create `crates/ag-ui-server/` crate scaffold": [
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847016754
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783848675532
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783848779019
+      }
+    ],
+    "5.2 Implement `crates/ag-ui-server/src/error.rs`": [
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847016779
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783848784525
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783848789171
+      }
+    ],
+    "5.3 Implement `crates/ag-ui-server/src/encoder.rs`": [
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847016806
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783848793978
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783848798675
+      }
+    ],
+    "5.4 Write inline tests for encoder": [
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847016832
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783848803758
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783848884463
+      }
+    ],
+    "5.5 Write property test for SSE frame round-trip": [
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847016858
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783848889065
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783850544716
+      }
+    ],
+    "6.1 Implement `crates/ag-ui-server/src/verify.rs`": [
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847016886
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783850557330
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783850705266
+      }
+    ],
+    "6.2 Write inline tests for verifier": [
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847016914
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783850711100
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783850716282
+      }
+    ],
+    "6.3 Write property tests for verifier": [
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847016939
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783850721108
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783850852465
+      }
+    ],
+    "7. Checkpoint - Ensure all protocol types and core server components pass": [
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847016970
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783850858393
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783850955620
+      }
+    ],
+    "8.1 Implement `crates/ag-ui-server/src/agent.rs`": [
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847016991
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783850966653
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783851110069
+      }
+    ],
+    "8.2 Implement `crates/ag-ui-server/src/emitter.rs`": [
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847017020
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783851118336
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783851123342
+      }
+    ],
+    "8.3 Implement `crates/ag-ui-server/src/pipeline.rs`": [
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847017041
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783851128884
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783851258364
+      }
+    ],
+    "8.4 Write integration tests in `crates/ag-ui-server/tests/pipeline.rs`": [
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847017072
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783851263472
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783851361822
+      }
+    ],
+    "8.5 Write property tests for run pipeline": [
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847017102
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783851366806
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783851611475
+      }
+    ],
+    "9.1 Extend EventEmitter with typed helper methods": [
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847017133
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783851627552
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783851756096
+      }
+    ],
+    "9.2 Implement `crates/ag-ui-server/src/state.rs`": [
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847017156
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783851761831
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783851842500
+      }
+    ],
+    "9.3 Write tests for emitter helpers and state diff": [
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847017180
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783851848092
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783851937262
+      }
+    ],
+    "9.4 Write property test for state diff round-trip": [
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847017205
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783851942353
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783852035001
+      }
+    ],
+    "10.1 Add axum feature to `crates/ag-ui-server/Cargo.toml`": [
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847017230
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783852047875
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783852063362
+      }
+    ],
+    "10.2 Implement `crates/ag-ui-server/src/axum.rs`": [
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847017254
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783852068643
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783852163200
+      }
+    ],
+    "10.3 Write integration test `crates/ag-ui-server/tests/axum_router.rs`": [
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847017278
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783852168602
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783852273074
+      }
+    ],
+    "11.1 Create `examples/agentic-chat/` crate": [
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847017303
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783852279196
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783852407648
+      }
+    ],
+    "11.2 Create Dockerfile and docker-compose.yml": [
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847017329
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783852412978
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783852447888
+      }
+    ],
+    "11.3 Create `.github/workflows/ci.yml`": [
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847017354
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783852453401
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783852684837
+      }
+    ],
+    "12. Final checkpoint - Ensure all tests pass and workspace is clean": [
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847017378
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783852690982
+      },
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783852790295
+      }
+    ],
+    "1. Workspace scaffold and message types": [
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783847690781
+      }
+    ],
+    "2. Run input types": [
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783848007482
+      }
+    ],
+    "3. Full event vocabulary (33 events)": [
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783848499646
+      }
+    ],
+    "4. Agent capabilities descriptor": [
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783848664248
+      }
+    ],
+    "5. SSE event encoder": [
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783850544749
+      }
+    ],
+    "6. Event sequence verifier": [
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783850852514
+      }
+    ],
+    "8. Agent trait, EventEmitter, and run pipeline": [
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783851611506
+      }
+    ],
+    "9. EventEmitter ergonomics and state diff helper": [
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783852035027
+      }
+    ],
+    "10. Axum integration": [
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783852273120
+      }
+    ],
+    "11. Example agentic-chat server and Docker packaging": [
+      {
+        "executionId": "474058cd-d44d-46bd-a783-4fa9f3605728",
+        "chatSessionId": "sess_f3c353fd-1a72-413a-96ef-d2f27ab39212",
+        "timestamp": 1783852684868
+      }
+    ]
+  }
+}
