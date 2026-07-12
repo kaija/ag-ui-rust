@@ -25,6 +25,9 @@ pub struct Tool {
     /// JSON Schema for the tool parameters.
     #[serde(skip_serializing_if = "Option::is_none")]
     pub parameters: Option<Value>,
+    /// Arbitrary tool metadata (e.g. A2A schema extensions).
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub metadata: Option<serde_json::Map<String, Value>>,
 }
 
 /// A pause requested by the agent, carried in a `RUN_FINISHED` interrupt outcome.

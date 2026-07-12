@@ -251,6 +251,7 @@ fn arb_tool() -> impl Strategy<Value = Tool> {
             name,
             description,
             parameters,
+            metadata: None,
         })
 }
 

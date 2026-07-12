@@ -5,6 +5,9 @@ description = "Data types for the AG-UI (Agent-User Interaction) protocol."
 edition.workspace = true
 license.workspace = true
 repository.workspace = true
+readme = "README.md"
+keywords = ["ag-ui", "agent", "protocol", "sse", "ai"]
+categories = ["data-structures", "encoding", "web-programming"]
 
 [dependencies]
 serde = { version = "1", features = ["derive"] }

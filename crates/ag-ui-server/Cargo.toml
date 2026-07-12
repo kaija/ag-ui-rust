@@ -5,6 +5,9 @@ description = "Server-side runtime for the AG-UI protocol: agent trait, event st
 edition.workspace = true
 license.workspace = true
 repository.workspace = true
+readme = "README.md"
+keywords = ["ag-ui", "agent", "server", "sse", "ai"]
+categories = ["web-programming::http-server", "asynchronous", "network-programming"]
 
 [dependencies]
 ag-ui-protocol = { path = "../ag-ui-protocol" }
