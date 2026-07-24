@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ag-ui-rust — AG-UI Protocol for Rust</title>
+  <meta name="description" content="A Rust implementation of the AG-UI protocol: wire-compatible event types, an async server runtime, and typed streaming handles for building agent-to-frontend integrations." />
+  <meta name="theme-color" content="#5856D6" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="ag-ui-rust — AG-UI Protocol for Rust" />
+  <meta property="og:description" content="Wire-compatible AG-UI event types and an async server runtime for Rust. Protocol verification, typed streaming handles, and RFC 6902 state diffing built in." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ag-ui-rust.arlo-ai.app" />
+  <link rel="canonical" href="https://ag-ui-rust.arlo-ai.app" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="nav" aria-label="Main navigation">
+    <div class="nav-inner container">
+      <a href="/" class="nav-brand" aria-label="ag-ui-rust home">
+        <svg class="nav-logo" width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <rect width="28" height="28" rx="7" fill="#5856D6"/>
+          <path d="M6 14h4l2-6 4 12 2-6h4" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>ag-ui-rust</span>
+      </a>
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#crates">Crates</a>
+        <a href="#docs">Docs</a>
+        <a href="https://github.com/kaija/ag-ui-rust" class="btn btn-sm" target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+          GitHub
+        </a>
+      </div>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">Open Source &middot; MIT</div>
+        <h1>AG-UI for Rust.</h1>
+        <p class="hero-subtitle">
+          A Rust implementation of the AG-UI protocol — the open, event-based protocol for streaming structured events between AI agents and frontend applications.
+        </p>
+        <div class="hero-actions">
+          <a href="https://github.com/kaija/ag-ui-rust" class="btn btn-primary" target="_blank" rel="noopener">
+            <svg width="20" height="20" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+            View on GitHub
+          </a>
+          <a href="../docs/spec/README.md" class="btn btn-secondary">Read the Docs</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="code-window">
+          <div class="code-window-titlebar">
+            <span class="code-window-dot red"></span>
+            <span class="code-window-dot yellow"></span>
+            <span class="code-window-dot green"></span>
+            <span class="code-window-title">src/main.rs</span>
+          </div>
+          <pre><code><span class="tok-kw">use</span> ag_ui_server::axum::agent_router;
+<span class="tok-kw">use</span> ag_ui_server::protocol::{Message, RunAgentInput, UserContent};
+<span class="tok-kw">use</span> ag_ui_server::{Agent, AgentError, EventEmitter, RunOutcome};
+
+<span class="tok-kw">struct</span> <span class="tok-type">MyAgent</span>;
+
+<span class="tok-kw">impl</span> <span class="tok-type">Agent</span> <span class="tok-kw">for</span> <span class="tok-type">MyAgent</span> {
+    <span class="tok-kw">async fn</span> <span class="tok-fn">run</span>(&amp;self, input: RunAgentInput, emitter: EventEmitter)
+        -&gt; <span class="tok-type">Result</span>&lt;RunOutcome, AgentError&gt; {
+        <span class="tok-kw">let</span> msg = emitter.start_text_message().<span class="tok-kw">await</span>?;
+        msg.content(<span class="tok-str">"Hello from Rust!"</span>).<span class="tok-kw">await</span>?;
+        msg.end().<span class="tok-kw">await</span>?;
+        <span class="tok-type">Ok</span>(RunOutcome::success())
+    }
+}
+
+<span class="tok-comment">// axum::serve(listener, agent_router(MyAgent)).await?;</span></code></pre>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="features">
+    <div class="container">
+      <div class="section-header">
+        <h2>What you get</h2>
+        <p>Protocol compliance handled for you, without giving up control of the transport.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          </div>
+          <h3>Protocol fidelity</h3>
+          <p>98% spec coverage, wire-compatible with the official TypeScript and Python SDKs.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          </div>
+          <h3>Lifecycle framing</h3>
+          <p><code>RUN_STARTED</code> / <code>RUN_FINISHED</code> / <code>RUN_ERROR</code> emitted automatically around every run.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+          </div>
+          <h3>Protocol verification</h3>
+          <p>Ordering violations are caught and surfaced as <code>RUN_ERROR</code> before they ever reach the client.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          <h3>Typed streaming handles</h3>
+          <p><code>TextMessageHandle</code> and <code>ToolCallHandle</code> make invalid event sequences unrepresentable at the type level.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+          </div>
+          <h3>State management</h3>
+          <p>RFC 6902 JSON Patch diffing via <code>diff_states()</code> for efficient <code>STATE_DELTA</code> events.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+          </div>
+          <h3>Framework flexibility</h3>
+          <p>Use the Axum integration, or call <code>run_agent()</code> directly and stream it over any HTTP framework.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Crates -->
+  <section id="crates" class="crates">
+    <div class="container">
+      <div class="section-header">
+        <h2>Two crates, one protocol</h2>
+        <p>A pure data layer you can depend on anywhere, and a runtime for serving it.</p>
+      </div>
+      <div class="crates-grid">
+        <div class="crate-card">
+          <div class="crate-logo">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+          </div>
+          <h3>ag-ui-protocol</h3>
+          <p>Wire-compatible data types for all 33 AG-UI events, 7 message roles, capabilities, and input payloads. Zero runtime deps beyond serde.</p>
+          <code class="crate-install">ag-ui-protocol = "0.1"</code>
+          <a class="crate-link" href="https://github.com/kaija/ag-ui-rust/tree/main/crates/ag-ui-protocol" target="_blank" rel="noopener">View crate &rarr;</a>
+        </div>
+        <div class="crate-card">
+          <div class="crate-logo">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 100 20 10 10 0 000-20z"/><path d="M12 6v6l4 2"/></svg>
+          </div>
+          <h3>ag-ui-server</h3>
+          <p>Async runtime: <code>Agent</code> trait, lifecycle pipeline, protocol verification, SSE encoding, and an optional Axum integration.</p>
+          <code class="crate-install">ag-ui-server = { version = "0.1", features = ["axum"] }</code>
+          <a class="crate-link" href="https://github.com/kaija/ag-ui-rust/tree/main/crates/ag-ui-server" target="_blank" rel="noopener">View crate &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Docs teaser -->
+  <section id="docs" class="docs">
+    <div class="container">
+      <div class="docs-content">
+        <h2>Protocol reference</h2>
+        <p>A full spec breakdown lives in the repo — every event, message type, and lifecycle rule.</p>
+        <div class="docs-grid">
+          <a class="docs-item" href="https://github.com/kaija/ag-ui-rust/blob/main/docs/spec/02-events.md" target="_blank" rel="noopener">
+            <span class="docs-arrow" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 20 20" fill="none"><path d="M7 4l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span><strong>Events</strong> — all 27 event types &amp; flow patterns</span>
+          </a>
+          <a class="docs-item" href="https://github.com/kaija/ag-ui-rust/blob/main/docs/spec/04-messages.md" target="_blank" rel="noopener">
+            <span class="docs-arrow" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 20 20" fill="none"><path d="M7 4l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span><strong>Messages</strong> — roles, multimodal content, tool calls</span>
+          </a>
+          <a class="docs-item" href="https://github.com/kaija/ag-ui-rust/blob/main/docs/spec/06-state-management.md" target="_blank" rel="noopener">
+            <span class="docs-arrow" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 20 20" fill="none"><path d="M7 4l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span><strong>State management</strong> — snapshot/delta &amp; JSON Patch</span>
+          </a>
+          <a class="docs-item" href="https://github.com/kaija/ag-ui-rust/blob/main/docs/spec/07-interrupts.md" target="_blank" rel="noopener">
+            <span class="docs-arrow" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 20 20" fill="none"><path d="M7 4l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span><strong>Interrupts</strong> — human-in-the-loop resume contract</span>
+          </a>
+          <a class="docs-item" href="https://github.com/kaija/ag-ui-rust/blob/main/docs/spec/08-reasoning.md" target="_blank" rel="noopener">
+            <span class="docs-arrow" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 20 20" fill="none"><path d="M7 4l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span><strong>Reasoning</strong> — chain-of-thought &amp; ZDR compliance</span>
+          </a>
+          <a class="docs-item" href="https://github.com/kaija/ag-ui-rust/blob/main/docs/spec/12-generative-ui.md" target="_blank" rel="noopener">
+            <span class="docs-arrow" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 20 20" fill="none"><path d="M7 4l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span><strong>Generative UI</strong> — A2UI, Open-JSON-UI, MCP-UI</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Open Source -->
+  <section id="open-source" class="open-source">
+    <div class="container">
+      <div class="oss-content">
+        <h2>Open source, always</h2>
+        <p>ag-ui-rust is free to use, modify, and distribute under the MIT license. Built on Tokio and Serde, with an optional Axum integration.</p>
+        <div class="tech-pills">
+          <span class="pill">Rust</span>
+          <span class="pill">Tokio</span>
+          <span class="pill">Axum</span>
+          <span class="pill">Serde</span>
+          <span class="pill">JSON Patch</span>
+        </div>
+        <a href="https://github.com/kaija/ag-ui-rust" class="btn btn-primary" target="_blank" rel="noopener">
+          <svg width="20" height="20" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+          Star on GitHub
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <svg class="nav-logo" width="24" height="24" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <rect width="28" height="28" rx="7" fill="#5856D6"/>
+            <path d="M6 14h4l2-6 4 12 2-6h4" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span>ag-ui-rust</span>
+        </div>
+        <div class="footer-links">
+          <a href="https://github.com/kaija/ag-ui-rust" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://github.com/kaija/ag-ui-rust/issues" target="_blank" rel="noopener">Issues</a>
+          <a href="https://crates.io/crates/ag-ui-server" target="_blank" rel="noopener">crates.io</a>
+          <a href="https://github.com/kaija/ag-ui-rust/blob/main/LICENSE" target="_blank" rel="noopener">License</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
