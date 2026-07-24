@@ -406,6 +406,11 @@ img {
   white-space: nowrap;
 }
 
+.crate-links {
+  display: flex;
+  gap: 20px;
+}
+
 .crate-card a.crate-link {
   font-size: 0.8125rem;
   font-weight: 500;
