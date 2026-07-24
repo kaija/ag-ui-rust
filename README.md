@@ -2,6 +2,8 @@
 
 A Rust implementation of the [AG-UI (Agent-User Interaction) protocol](https://docs.ag-ui.com) — the open, event-based protocol for streaming structured events between AI agents and frontend applications.
 
+🌐 [ag-ui-rust.arlo-ai.app](https://ag-ui-rust.arlo-ai.app)
+
 ## Crates
 
 | Crate | Description |
