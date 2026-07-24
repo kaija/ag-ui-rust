@@ -20,8 +20,8 @@ ag-ui-server = { version = "0.1", features = ["axum"] }
 
 ```rust
 use ag_ui_server::axum::agent_router;
-use ag_ui_server::protocol::{Message, RunAgentInput, UserContent};
 use ag_ui_server::{Agent, AgentError, EventEmitter, RunOutcome};
+use ag_ui_protocol::RunAgentInput;
 
 struct MyAgent;
 
@@ -50,9 +50,55 @@ async fn main() {
 - **Protocol fidelity** — 98% spec coverage, wire-compatible with the TypeScript and Python SDKs
 - **Lifecycle framing** — `RUN_STARTED` / `RUN_FINISHED` / `RUN_ERROR` emitted automatically
 - **Protocol verification** — ordering violations are caught and surfaced as `RUN_ERROR` before reaching the client
+- **HITL support** — pause a run with `RunOutcome::Interrupt`, resume via `input.resume` entries
 - **Typed streaming handles** — `TextMessageHandle` and `ToolCallHandle` prevent invalid event sequences at the type level
 - **State management** — RFC 6902 JSON Patch diffing via `diff_states()`
 - **Framework flexibility** — use the Axum integration or call `run_agent()` directly with any HTTP framework
+
+## HITL (Human-in-the-Loop)
+
+The server crate has first-class support for interrupting a run to request human approval before executing a tool, then resuming with the user's decision.
+
+**Pause:** return `RunOutcome::Interrupt` from your agent with one `Interrupt` per pending action:
+
+```rust
+use ag_ui_protocol::Interrupt;
+use ag_ui_server::RunOutcome;
+
+return Ok(RunOutcome::Interrupt(vec![Interrupt {
+    id: tool_call_id.clone(),
+    reason: "tool_call:read_file".into(),
+    message: Some(format!("Agent wants to call read_file with args: {args}")),
+    tool_call_id: Some(tool_call_id),
+    response_schema: Some(serde_json::json!({
+        "type": "object",
+        "properties": { "approved": { "type": "boolean" } },
+        "required": ["approved"]
+    })),
+    expires_at: None,
+    metadata: None,
+}]));
+```
+
+This produces a `RUN_FINISHED` event with `outcome.type = "interrupt"` in the SSE stream. The frontend shows an approval UI.
+
+**Resume:** the client POSTs the next run with `input.resume` containing one `ResumeEntry` per interrupt:
+
+```rust
+// input.resume is populated by the client:
+// [{ interruptId: "...", status: "resolved"|"cancelled", payload: {...} }]
+
+if let Some(entries) = input.resume.take() {
+    for entry in &entries {
+        match entry.status {
+            ResumeStatus::Resolved  => { /* execute the approved action */ }
+            ResumeStatus::Cancelled => { /* skip — inject a cancelled message */ }
+        }
+    }
+}
+```
+
+**Frontend:** if you use `@assistant-ui/react-ag-ui`, the `useAgUiInterrupts()` and `useAgUiSubmitInterruptResponses()` hooks handle the interrupt/resume cycle automatically.
 
 ## Project Structure
 
@@ -61,23 +107,6 @@ ag-ui-rust/
   crates/
     ag-ui-protocol/   # Pure data types (serde only)
     ag-ui-server/     # Async runtime (tokio + futures-util)
-  examples/
-    agentic-chat/     # Minimal working agent server
-```
-
-## Running the Example
-
-```sh
-cargo run -p agentic-chat
-# Agent listening on http://0.0.0.0:8000
-```
-
-Test with curl:
-
-```sh
-curl -X POST http://localhost:8000 \
-  -H "Content-Type: application/json" \
-  -d '{"threadId":"t1","runId":"r1","messages":[{"role":"user","id":"m1","content":"Hi"}],"tools":[],"context":[],"state":null,"forwardedProps":{}}'
 ```
 
 ## Building
